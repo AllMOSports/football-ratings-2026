@@ -14119,5 +14119,113 @@
     "score2": 17,
     "forfeit": false,
     "overtime": false
+  },
+  {
+    "date": "2026-11-27",
+    "team1": "Thayer",
+    "score1": 52,
+    "team2": "Tipton with Bunceton",
+    "score2": 26,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-11-27",
+    "team1": "East Buchanan",
+    "score1": 14,
+    "team2": "Salisbury",
+    "score2": 42,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-11-27",
+    "team1": "Valle Catholic",
+    "score1": 0,
+    "team2": "Lamar",
+    "score2": 28,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-11-27",
+    "team1": "Blair Oaks",
+    "score1": 7,
+    "team2": "Centralia",
+    "score2": 14,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-11-27",
+    "team1": "MICDS",
+    "score1": 41,
+    "team2": "St. Pius X (Festus)",
+    "score2": 62,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-11-27",
+    "team1": "Cassville",
+    "score1": 14,
+    "team2": "St. Pius X (Kansas City)",
+    "score2": 20,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-11-27",
+    "team1": "Festus",
+    "score1": 0,
+    "team2": "Lift for Life Academy Charter",
+    "score2": 20,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-11-27",
+    "team1": "Kearney",
+    "score1": 59,
+    "team2": "Warrensburg",
+    "score2": 21,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-11-27",
+    "team1": "Eureka",
+    "score1": 30,
+    "team2": "Cardinal Ritter",
+    "score2": 62,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-11-27",
+    "team1": "Helias Catholic",
+    "score1": 37,
+    "team2": "Grain Valley",
+    "score2": 18,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-11-27",
+    "team1": "SLUH",
+    "score1": 24,
+    "team2": "Jackson",
+    "score2": 42,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-11-27",
+    "team1": "Blue Springs",
+    "score1": 14,
+    "team2": "Rockhurst",
+    "score2": 35,
+    "forfeit": false,
+    "overtime": false
   }
 ]
