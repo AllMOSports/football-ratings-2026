@@ -1,13 +1,1 @@
 class,round,district,home_seed,home,away_seed,away,miles,miles_estimated,drive_minutes,home_win_prob
-1,Semifinal,4,1,Tipton with Bunceton,1,Thayer,204,False,217,0.8475
-1,Semifinal,7,1,Salisbury,1,East Buchanan,137,False,142,0.8736
-2,Semifinal,4,1,Lamar,1,Valle Catholic,314,False,297,0.345
-2,Semifinal,7,1,Centralia,1,Blair Oaks,58,False,62,0.1961
-3,Semifinal,3,3,MICDS,1,St. Pius X (Festus),39,False,40,0.2102
-3,Semifinal,8,1,St. Pius X (Kansas City),1,Cassville,201,False,198,0.8023
-4,Semifinal,3,2,Lift for Life Academy Charter,1,Festus,34,False,34,0.5257
-4,Semifinal,8,1,Kearney,2,Warrensburg,72,False,80,0.9936
-5,Semifinal,3,4,Cardinal Ritter,1,Eureka,27,False,29,0.7397
-5,Semifinal,7,1,Grain Valley,1,Helias Catholic,138,False,125,0.2129
-6,Semifinal,3,2,SLUH,1,Jackson,110,False,104,0.0413
-6,Semifinal,7,3,Rockhurst,1,Blue Springs,26,False,28,0.3017
