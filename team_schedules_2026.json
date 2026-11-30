@@ -824,6 +824,18 @@
         "won": true,
         "overtime": false,
         "forfeit": false
+      },
+      {
+        "date": "11/27/2026",
+        "opponent": "Tipton with Bunceton",
+        "opponent_type": "in_state",
+        "opponent_class": 1,
+        "played": true,
+        "my_score": 52,
+        "opp_score": 26,
+        "won": true,
+        "overtime": false,
+        "forfeit": false
       }
     ]
   },
@@ -2700,6 +2712,18 @@
         "won": true,
         "overtime": false,
         "forfeit": false
+      },
+      {
+        "date": "11/27/2026",
+        "opponent": "Thayer",
+        "opponent_type": "in_state",
+        "opponent_class": 1,
+        "played": true,
+        "my_score": 26,
+        "opp_score": 52,
+        "won": false,
+        "overtime": false,
+        "forfeit": false
       }
     ]
   },
@@ -3678,6 +3702,18 @@
         "my_score": 22,
         "opp_score": 19,
         "won": true,
+        "overtime": false,
+        "forfeit": false
+      },
+      {
+        "date": "11/27/2026",
+        "opponent": "Salisbury",
+        "opponent_type": "in_state",
+        "opponent_class": 1,
+        "played": true,
+        "my_score": 14,
+        "opp_score": 42,
+        "won": false,
         "overtime": false,
         "forfeit": false
       }
@@ -4773,6 +4809,18 @@
         "played": true,
         "my_score": 22,
         "opp_score": 0,
+        "won": true,
+        "overtime": false,
+        "forfeit": false
+      },
+      {
+        "date": "11/27/2026",
+        "opponent": "East Buchanan",
+        "opponent_type": "in_state",
+        "opponent_class": 1,
+        "played": true,
+        "my_score": 42,
+        "opp_score": 14,
         "won": true,
         "overtime": false,
         "forfeit": false
@@ -7456,6 +7504,18 @@
         "won": true,
         "overtime": false,
         "forfeit": false
+      },
+      {
+        "date": "11/27/2026",
+        "opponent": "Lamar",
+        "opponent_type": "in_state",
+        "opponent_class": 2,
+        "played": true,
+        "my_score": 0,
+        "opp_score": 28,
+        "won": false,
+        "overtime": false,
+        "forfeit": false
       }
     ]
   },
@@ -8996,6 +9056,18 @@
         "won": true,
         "overtime": false,
         "forfeit": false
+      },
+      {
+        "date": "11/27/2026",
+        "opponent": "Valle Catholic",
+        "opponent_type": "in_state",
+        "opponent_class": 2,
+        "played": true,
+        "my_score": 28,
+        "opp_score": 0,
+        "won": true,
+        "overtime": false,
+        "forfeit": false
       }
     ]
   },
@@ -9542,6 +9614,18 @@
         "my_score": 59,
         "opp_score": 8,
         "won": true,
+        "overtime": false,
+        "forfeit": false
+      },
+      {
+        "date": "11/27/2026",
+        "opponent": "Centralia",
+        "opponent_type": "in_state",
+        "opponent_class": 2,
+        "played": true,
+        "my_score": 7,
+        "opp_score": 14,
+        "won": false,
         "overtime": false,
         "forfeit": false
       }
@@ -11605,6 +11689,18 @@
         "played": true,
         "my_score": 38,
         "opp_score": 14,
+        "won": true,
+        "overtime": false,
+        "forfeit": false
+      },
+      {
+        "date": "11/27/2026",
+        "opponent": "Blair Oaks",
+        "opponent_type": "in_state",
+        "opponent_class": 2,
+        "played": true,
+        "my_score": 14,
+        "opp_score": 7,
         "won": true,
         "overtime": false,
         "forfeit": false
@@ -14908,6 +15004,18 @@
         "won": true,
         "overtime": false,
         "forfeit": false
+      },
+      {
+        "date": "11/27/2026",
+        "opponent": "MICDS",
+        "opponent_type": "in_state",
+        "opponent_class": 3,
+        "played": true,
+        "my_score": 62,
+        "opp_score": 41,
+        "won": true,
+        "overtime": false,
+        "forfeit": false
       }
     ]
   },
@@ -15430,6 +15538,18 @@
         "my_score": 42,
         "opp_score": 41,
         "won": true,
+        "overtime": false,
+        "forfeit": false
+      },
+      {
+        "date": "11/27/2026",
+        "opponent": "St. Pius X (Festus)",
+        "opponent_type": "in_state",
+        "opponent_class": 3,
+        "played": true,
+        "my_score": 41,
+        "opp_score": 62,
+        "won": false,
         "overtime": false,
         "forfeit": false
       }
@@ -18056,6 +18176,18 @@
         "won": true,
         "overtime": false,
         "forfeit": false
+      },
+      {
+        "date": "11/27/2026",
+        "opponent": "St. Pius X (Kansas City)",
+        "opponent_type": "in_state",
+        "opponent_class": 3,
+        "played": true,
+        "my_score": 14,
+        "opp_score": 20,
+        "won": false,
+        "overtime": false,
+        "forfeit": false
       }
     ]
   },
@@ -20516,6 +20648,18 @@
         "won": true,
         "overtime": false,
         "forfeit": false
+      },
+      {
+        "date": "11/27/2026",
+        "opponent": "Cassville",
+        "opponent_type": "in_state",
+        "opponent_class": 3,
+        "played": true,
+        "my_score": 20,
+        "opp_score": 14,
+        "won": true,
+        "overtime": false,
+        "forfeit": false
       }
     ]
   },
@@ -20806,6 +20950,18 @@
         "my_score": 48,
         "opp_score": 28,
         "won": true,
+        "overtime": false,
+        "forfeit": false
+      },
+      {
+        "date": "11/27/2026",
+        "opponent": "Lift for Life Academy Charter",
+        "opponent_type": "in_state",
+        "opponent_class": 4,
+        "played": true,
+        "my_score": 0,
+        "opp_score": 20,
+        "won": false,
         "overtime": false,
         "forfeit": false
       }
@@ -22857,6 +23013,18 @@
         "played": true,
         "my_score": 34,
         "opp_score": 20,
+        "won": true,
+        "overtime": false,
+        "forfeit": false
+      },
+      {
+        "date": "11/27/2026",
+        "opponent": "Festus",
+        "opponent_type": "in_state",
+        "opponent_class": 4,
+        "played": true,
+        "my_score": 20,
+        "opp_score": 0,
         "won": true,
         "overtime": false,
         "forfeit": false
@@ -25062,6 +25230,18 @@
         "my_score": 48,
         "opp_score": 34,
         "won": true,
+        "overtime": false,
+        "forfeit": false
+      },
+      {
+        "date": "11/27/2026",
+        "opponent": "Kearney",
+        "opponent_type": "in_state",
+        "opponent_class": 4,
+        "played": true,
+        "my_score": 21,
+        "opp_score": 59,
+        "won": false,
         "overtime": false,
         "forfeit": false
       }
@@ -27408,6 +27588,18 @@
         "won": true,
         "overtime": false,
         "forfeit": false
+      },
+      {
+        "date": "11/27/2026",
+        "opponent": "Warrensburg",
+        "opponent_type": "in_state",
+        "opponent_class": 4,
+        "played": true,
+        "my_score": 59,
+        "opp_score": 21,
+        "won": true,
+        "overtime": false,
+        "forfeit": false
       }
     ]
   },
@@ -28936,6 +29128,18 @@
         "won": true,
         "overtime": false,
         "forfeit": false
+      },
+      {
+        "date": "11/27/2026",
+        "opponent": "Cardinal Ritter",
+        "opponent_type": "in_state",
+        "opponent_class": 5,
+        "played": true,
+        "my_score": 30,
+        "opp_score": 62,
+        "won": false,
+        "overtime": false,
+        "forfeit": false
       }
     ]
   },
@@ -29913,6 +30117,18 @@
         "played": true,
         "my_score": 30,
         "opp_score": 15,
+        "won": true,
+        "overtime": false,
+        "forfeit": false
+      },
+      {
+        "date": "11/27/2026",
+        "opponent": "Eureka",
+        "opponent_type": "in_state",
+        "opponent_class": 5,
+        "played": true,
+        "my_score": 62,
+        "opp_score": 30,
         "won": true,
         "overtime": false,
         "forfeit": false
@@ -31992,6 +32208,18 @@
         "won": true,
         "overtime": false,
         "forfeit": false
+      },
+      {
+        "date": "11/27/2026",
+        "opponent": "Grain Valley",
+        "opponent_type": "in_state",
+        "opponent_class": 5,
+        "played": true,
+        "my_score": 37,
+        "opp_score": 18,
+        "won": true,
+        "overtime": false,
+        "forfeit": false
       }
     ]
   },
@@ -34032,6 +34260,18 @@
         "won": true,
         "overtime": false,
         "forfeit": false
+      },
+      {
+        "date": "11/27/2026",
+        "opponent": "Helias Catholic",
+        "opponent_type": "in_state",
+        "opponent_class": 5,
+        "played": true,
+        "my_score": 18,
+        "opp_score": 37,
+        "won": false,
+        "overtime": false,
+        "forfeit": false
       }
     ]
   },
@@ -35569,6 +35809,18 @@
         "played": true,
         "my_score": 45,
         "opp_score": 28,
+        "won": true,
+        "overtime": false,
+        "forfeit": false
+      },
+      {
+        "date": "11/27/2026",
+        "opponent": "SLUH",
+        "opponent_type": "in_state",
+        "opponent_class": 6,
+        "played": true,
+        "my_score": 42,
+        "opp_score": 24,
         "won": true,
         "overtime": false,
         "forfeit": false
@@ -37472,6 +37724,18 @@
         "won": true,
         "overtime": false,
         "forfeit": false
+      },
+      {
+        "date": "11/27/2026",
+        "opponent": "Jackson",
+        "opponent_type": "in_state",
+        "opponent_class": 6,
+        "played": true,
+        "my_score": 24,
+        "opp_score": 42,
+        "won": false,
+        "overtime": false,
+        "forfeit": false
       }
     ]
   },
@@ -39000,6 +39264,18 @@
         "won": true,
         "overtime": false,
         "forfeit": false
+      },
+      {
+        "date": "11/27/2026",
+        "opponent": "Rockhurst",
+        "opponent_type": "in_state",
+        "opponent_class": 6,
+        "played": true,
+        "my_score": 14,
+        "opp_score": 35,
+        "won": false,
+        "overtime": false,
+        "forfeit": false
       }
     ]
   },
@@ -40361,6 +40637,18 @@
         "played": true,
         "my_score": 17,
         "opp_score": 12,
+        "won": true,
+        "overtime": false,
+        "forfeit": false
+      },
+      {
+        "date": "11/27/2026",
+        "opponent": "Blue Springs",
+        "opponent_type": "in_state",
+        "opponent_class": 6,
+        "played": true,
+        "my_score": 35,
+        "opp_score": 14,
         "won": true,
         "overtime": false,
         "forfeit": false
