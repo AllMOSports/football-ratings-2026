@@ -1,8 +1,8 @@
 classification,district,ovr_rank,school,ovr_rating,q1,q2,q3,q4
-1,4,45,Tipton with Bunceton,32.84,6-0,1-0,2-0,3-0
-1,1,95,Thayer,14.29,2-2,4-0,1-0,1-0
+1,4,45,Tipton with Bunceton,32.84,6-1,1-0,2-0,3-0
+1,1,95,Thayer,14.29,3-2,4-0,1-0,1-0
 1,3,125,Miller,3.25,5-3,2-0,1-0,1-0
-1,7,127,Salisbury,2.9,1-0,1-0,5-0,5-0
+1,7,127,Salisbury,2.9,1-0,2-0,5-0,5-0
 1,4,134,Skyline,2.17,4-3,3-0,1-0,0-0
 1,3,149,Marionville,-0.96,6-3,1-0,1-0,0-0
 1,3,174,Pierce City,-8.69,2-5,1-1,2-0,0-0
@@ -10,7 +10,7 @@ classification,district,ovr_rank,school,ovr_rating,q1,q2,q3,q4
 1,4,181,Russellville,-12.21,1-2,0-0,2-0,4-0
 1,1,192,Portageville,-15.3,0-2,3-1,2-0,3-0
 1,5,195,North Platte,-15.82,0-4,4-2,3-0,0-0
-1,6,198,East Buchanan,-16.41,3-3,2-0,2-0,2-0
+1,6,198,East Buchanan,-16.41,3-4,2-0,2-0,2-0
 1,5,200,Carrollton,-17.0,0-2,1-0,3-0,4-0
 1,1,207,Hayti,-19.18,1-4,0-0,2-0,2-0
 1,3,208,Ash Grove,-19.33,2-5,1-0,2-0,0-0
@@ -41,10 +41,10 @@ classification,district,ovr_rank,school,ovr_rating,q1,q2,q3,q4
 1,2,291,Veritas Christian Academy,-67.52,0-0,0-2,0-1,3-2
 1,2,297,Crystal City,-72.03,0-1,0-1,0-1,2-5
 1,2,298,Grandview (Hillsboro),-78.26,0-2,0-2,0-2,0-4
-2,2,20,Valle Catholic,47.48,4-0,3-0,4-0,1-0
-2,4,26,Lamar,43.63,9-0,2-0,0-0,0-0
-2,5,31,Blair Oaks,40.95,5-1,4-0,1-0,1-0
-2,7,60,Centralia,26.4,4-0,4-0,2-0,2-0
+2,2,20,Valle Catholic,47.48,4-1,3-0,4-0,1-0
+2,4,26,Lamar,43.63,10-0,2-0,0-0,0-0
+2,5,31,Blair Oaks,40.95,5-2,4-0,1-0,1-0
+2,7,60,Centralia,26.4,5-0,4-0,2-0,2-0
 2,3,70,Fair Grove,21.12,3-2,4-0,3-0,1-0
 2,8,79,Mid-Buchanan,18.48,0-0,4-1,4-0,1-0
 2,7,100,Palmyra,12.42,1-4,3-0,2-0,2-0
@@ -95,16 +95,16 @@ classification,district,ovr_rank,school,ovr_rating,q1,q2,q3,q4
 2,7,294,Highland,-70.77,0-3,0-1,0-4,0-1
 2,2,295,Duchesne,-70.91,0-0,0-1,0-1,2-5
 2,2,300,Confluence Prep Academy Charter,-86.58,0-0,0-1,0-2,0-4
-3,8,11,St. Pius X (Kansas City),55.75,6-2,2-0,0-0,0-0
-3,6,30,Cassville,41.36,4-1,5-0,1-0,0-0
+3,8,11,St. Pius X (Kansas City),55.75,7-2,2-0,0-0,0-0
+3,6,30,Cassville,41.36,4-2,5-0,1-0,0-0
 3,8,34,Maryville,38.68,3-2,4-0,2-0,0-0
 3,6,44,Seneca,33.1,2-3,4-0,1-0,1-0
-3,2,63,St. Pius X (Festus),23.25,1-2,3-0,2-0,3-0
+3,2,63,St. Pius X (Festus),23.25,2-2,3-0,2-0,3-0
 3,5,69,Mountain Grove,21.26,1-3,1-0,5-0,2-0
 3,7,74,Pembroke Hill,19.37,1-1,3-0,3-0,2-0
 3,3,76,Lutheran North,19.15,1-5,1-0,0-0,2-0
 3,4,94,Southern Boone,14.58,1-3,4-0,3-0,1-0
-3,3,101,MICDS,11.3,2-4,2-0,1-0,4-0
+3,3,101,MICDS,11.3,2-5,2-0,1-0,4-0
 3,4,103,Hallsville,11.09,2-3,3-0,2-0,2-0
 3,7,104,Oak Grove,10.41,1-4,2-2,1-0,1-0
 3,8,109,Macon,8.93,2-2,1-1,2-0,1-0
@@ -149,12 +149,12 @@ classification,district,ovr_rank,school,ovr_rating,q1,q2,q3,q4
 3,2,276,Lutheran South,-50.79,0-2,0-1,0-3,2-2
 3,1,292,Doniphan,-69.99,0-0,0-3,0-1,0-4
 3,5,296,"Pleasant Hope with Halfway, Marion C. Early",-71.16,0-0,0-1,0-2,0-6
-4,8,2,Kearney,72.22,6-0,3-0,2-0,1-0
+4,8,2,Kearney,72.22,7-0,3-0,2-0,1-0
 4,8,16,Savannah,52.11,4-1,2-0,4-0,0-0
-4,5,48,Warrensburg,31.98,5-1,3-0,3-0,1-0
-4,3,50,Lift for Life Academy Charter,31.61,2-5,1-0,1-0,1-0
+4,5,48,Warrensburg,31.98,5-2,3-0,3-0,1-0
+4,3,50,Lift for Life Academy Charter,31.61,3-5,1-0,1-0,1-0
 4,6,53,Logan-Rogersville,30.83,3-2,1-0,4-0,1-0
-4,1,55,Festus,29.52,2-2,3-0,4-0,1-0
+4,1,55,Festus,29.52,2-3,3-0,4-0,1-0
 4,8,57,Smithville,28.44,0-4,2-0,2-0,2-0
 4,4,58,Hannibal,27.39,2-6,3-0,2-0,0-0
 4,5,64,Moberly,23.16,1-2,2-0,4-0,1-0
@@ -203,14 +203,14 @@ classification,district,ovr_rank,school,ovr_rating,q1,q2,q3,q4
 4,2,284,Affton,-56.8,0-0,0-2,0-1,2-4
 4,8,286,Northeast (Kansas City),-57.97,0-1,0-0,0-2,1-3
 4,7,299,East (Kansas City),-84.57,0-1,0-0,0-0,0-7
-5,5,14,Helias Catholic,52.87,5-0,5-0,0-0,2-0
+5,5,14,Helias Catholic,52.87,6-0,5-0,0-0,2-0
 5,6,17,Republic,50.14,5-2,2-0,3-0,0-0
-5,3,18,Cardinal Ritter,49.07,1-2,5-0,0-0,1-0
+5,3,18,Cardinal Ritter,49.07,2-2,5-0,0-0,1-0
 5,8,22,Platte County,46.04,2-3,2-0,3-0,2-0
 5,6,23,Carthage,46.0,2-4,2-0,3-0,0-0
 5,1,24,Farmington,44.6,1-2,4-0,6-0,0-0
-5,7,28,Grain Valley,41.68,3-1,3-1,2-0,2-0
-5,2,32,Eureka,40.33,3-0,5-2,2-0,0-0
+5,7,28,Grain Valley,41.68,3-2,3-1,2-0,2-0
+5,2,32,Eureka,40.33,3-1,5-2,2-0,0-0
 5,6,35,Webb City,38.04,1-4,3-0,2-0,0-0
 5,6,37,Neosho,37.64,3-2,3-0,3-0,1-0
 5,6,39,Branson,36.29,0-1,5-0,3-0,1-0
@@ -257,11 +257,11 @@ classification,district,ovr_rank,school,ovr_rating,q1,q2,q3,q4
 5,2,246,Webster Groves,-31.83,0-0,0-2,0-2,3-2
 5,1,264,Mehlville,-41.0,0-0,0-4,0-2,0-3
 5,8,271,Truman,-46.12,0-4,0-1,0-3,0-2
-6,6,1,Blue Springs,73.44,7-2,2-0,1-0,0-0
-6,1,3,Jackson,70.92,1-0,3-0,3-0,3-0
+6,6,1,Blue Springs,73.44,7-3,2-0,1-0,0-0
+6,1,3,Jackson,70.92,1-0,4-0,3-0,3-0
 6,7,4,North Kansas City,67.84,2-3,2-0,3-0,0-0
 6,7,5,Raymore-Peculiar,65.56,3-3,3-0,1-0,0-0
-6,7,6,Rockhurst,64.95,5-2,1-0,0-0,0-0
+6,7,6,Rockhurst,64.95,6-2,1-0,0-0,0-0
 6,8,7,Liberty North,63.76,3-3,4-1,1-0,0-0
 6,6,8,Lee's Summit North,63.04,1-2,3-0,3-0,0-0
 6,6,9,Lee's Summit,62.03,2-4,4-0,0-0,0-0
@@ -271,7 +271,7 @@ classification,district,ovr_rank,school,ovr_rating,q1,q2,q3,q4
 6,2,15,De Smet Jesuit,52.24,1-2,2-1,3-0,1-0
 6,8,19,Oak Park,47.75,0-5,2-1,4-0,0-0
 6,7,21,Lee's Summit West,46.54,1-6,3-0,1-0,0-0
-6,3,25,SLUH,44.43,0-2,1-1,3-0,5-0
+6,3,25,SLUH,44.43,0-3,1-1,3-0,5-0
 6,8,27,Park Hill,42.52,0-4,1-2,3-0,0-0
 6,6,29,Rock Bridge,41.45,0-1,3-2,1-0,3-0
 6,2,33,Kirkwood,40.0,0-1,0-1,4-0,4-0
