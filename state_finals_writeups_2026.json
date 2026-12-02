@@ -1,0 +1,72 @@
+{
+  "season": 2026,
+  "note": "Hand-edited previews for the Football State Championships page. Keyed by game id (class-1 ... class-6). The page shows 'paragraphs' in order; edit freely. Not touched by build_state_finals_2026.py.",
+  "games": {
+    "class-6": {
+      "headline": "Jackson's offense meets Rockhurst's defense in a battle of top-four teams",
+      "byline": "All MO Sports",
+      "paragraphs": [
+        "The Show-Me Bowl opens with its best matchup on paper. Jackson is #3 statewide and Rockhurst is #4. Their records look nothing alike, but by the ratings these two are almost even. The model projects a three-point game, the closest margin of the weekend.",
+        "Jackson has been the most dominant team in Class 6 from start to finish. The #1 seed in District 1 is 13-0, leads the class in offense at 46.4 points a game, and allows just 10.4 behind the class's #5 defense. Jackson hasn't played a one-score game all season, and no opponent has finished within 17 points. The playoff run went 49-7 over Lindbergh, 47-7 over Seckman, 45-28 over CBC, and 42-24 over SLUH. Jackson also beat a Class 5 finalist this year, Cardinal Ritter, 38-12. One caveat: Jackson is just 1-0 against Quad 1 opponents, so it has rarely faced a team built like Rockhurst.",
+        "Rockhurst is built entirely differently. The Hawklets played the toughest schedule in Class 6 and went 6-2 against Quad 1 opponents. All four losses came to elite teams: Kearney (#1 statewide), St. Pius X (Kansas City) (#12), and two Kansas powers, St. Thomas Aquinas and Bishop Miege. Rockhurst has the #1 defense in Class 6 by rating. Its offense ranks just 11th in the class and averages 23.9 points, so it lives in close games. The Hawklets are 7-3 in one-score games. As a #3 district seed, they won 33-32 at North Kansas City, 24-16 over Raymore-Peculiar, and 17-12 at Liberty North. Then they blew out Blue Springs 35-14 in the semifinal, a team they'd already beaten in the regular season. Rockhurst has beaten its projection in four of its last five games.",
+        "The one common opponent points both ways. Rockhurst beat SLUH 16-10, and Jackson beat SLUH 42-24 in the semifinal. That's the whole game in two scores: can Jackson's offense put up 40 on the best defense it has seen, or does Rockhurst drag it into a game in the teens?",
+        "History adds weight. Rockhurst has 23 Final Fours and nine state titles but is 9-7 in title games, and its last championship came in 2010, the last time it was rated #1 statewide. Jackson is 1-3 in title games, and its lone title came in 2020, also the year it was rated #1. Both schools have more than 1,290 students, and both have been in this spot before. If it's close in the fourth quarter, Rockhurst has the experience. If it isn't, Jackson's offense is why."
+      ]
+    },
+    "class-2": {
+      "headline": "Two unbeatens, one dynasty: Centralia gets its shot at Lamar",
+      "byline": "All MO Sports",
+      "paragraphs": [
+        "Two unbeaten teams meet, but they come from very different places. Lamar is the most successful program in Class 2 history. Centralia is having its best season since All MO Sports data begins in 2010. The model sees a wide gap, but 26-0 combined records make it hard to rule out a surprise.",
+        "Lamar is #1 in Class 2 with the top defense and #2 offense. It went 10-0 against Quad 1 opponents, the most Quad 1 wins of any team playing this weekend. It also played the #2 schedule in the class. The playoffs weren't close. Lamar won 55-0, 66-20, 43-0, and then 28-0 over Valle Catholic in the semifinal, allowing 20 points across four games. Its only close calls all year were 20-12 against Seneca and 28-21 against Cassville. Lamar has had a winning season every year since 2010 and ranks #2 statewide in Size-Adjusted Rankings, with an enrollment of 266.",
+        "Centralia went 5-0 against Quad 1 opponents and is #4 in Class 2 in both offense and defense. It averages 44.3 points a game, slightly more than Lamar, though against the 14th-ranked schedule in the class. The playoffs showed what Centralia can do in different kinds of games: blowouts of Monroe City (46-6), Palmyra (36-0), and Lawson (38-14), then a 14-7 semifinal win over Blair Oaks. That 14-7 game matters. It shows Centralia can win a low-scoring, physical game, and that's the kind Lamar usually forces.",
+        "The ratings explain why the model favors Lamar so heavily: a 48.5 overall rating against 29.1, driven by defense (26.6 to 13.3). Centralia scored freely all season, but it hasn't faced a defense like this one, which hasn't allowed a touchdown in three of its four playoff games.",
+        "Lamar is 10-2 in title games and last won in 2024. Missing the 2025 Final Four makes this a return trip rather than a title defense. Centralia is in its first Final Four since 2009 and its first title game since winning it all in 2003. Lamar is the clear favorite, but the matchup to watch is Centralia's offense against Lamar's defense."
+      ]
+    },
+    "class-4": {
+      "headline": "Unbeaten Kearney vs a Lift for Life team that's won seven of eight",
+      "byline": "All MO Sports",
+      "paragraphs": [
+        "On paper, this is the most lopsided final of the weekend. Kearney is the defending Class 4 champion and the #1 team in Missouri regardless of class. Lift for Life is #45 statewide and has six losses. But Lift for Life's season has changed completely since October, and that's worth knowing before writing this one off.",
+        "Kearney's 2026 season is the best in its program since 2010 data begins, and the first time it has been rated #1 statewide (its previous best was #3 in 2015). Kearney leads Class 4 in both offense and defense, scoring 48.2 points a game and allowing 7.0. It is 7-0 against Quad 1 opponents and owns wins over two other state finalists: Rockhurst (22-13) and St. Pius X (Kansas City) (31-6). Kearney hasn't played a one-score game, and its playoff wins came by 49, 17, 45, and 38 points. With 790 students, it's also one of the biggest schools in Class 4.",
+        "Lift for Life went 3-6 to start the season against a schedule few Class 4 teams would take on: De Smet, SLUH, Chaminade, Class 5 finalist Cardinal Ritter, and Brentwood from Tennessee. Several of those losses were close, 10-6 to St. Mary's and 30-22 to Ritter. Lift for Life also beat Class 6 Hickman 18-13. Since then it has won seven of eight, entering the playoffs as the #2 seed in District 3. In the playoffs it beat Gateway 38-8, University City 24-6, and Hannibal 34-20, then shut out Festus 20-0 on the road in the semifinal. Lift for Life is #9 statewide in Size-Adjusted Rankings, with 285 students.",
+        "The matchup comes down to Lift for Life's defense against Kearney's offense. Lift for Life has the #2 defense in Class 4 and allowed 34 points in four playoff games. Its offense ranks 17th in the class, which explains the projection. To win, Lift for Life needs a game in the 10-to-14 point range, long drives, and a turnover or two. Its 20-0 semifinal shows its defense can do its part.",
+        "Kearney is 6-1 in title games, with titles in 2002, 2003, 2009, 2015, 2023, and 2025, and it's playing for a third title in four seasons. Lift for Life is in its second straight title game, but in a new class. Last year it reached the Class 3 final and lost to Seneca. Now in Class 4, it's still chasing the program's first state championship, this time against the state's best team."
+      ]
+    },
+    "class-5": {
+      "headline": "The #1 offense vs the #1 defense in the closest projection of the weekend",
+      "byline": "All MO Sports",
+      "paragraphs": [
+        "By the model, this is the most even title game of the weekend: a four-point projection and close to a coin flip. It's also a true clash of styles: the #1 offense in Class 5 against the #1 defense in Class 5, with recent history on the underdog's side.",
+        "Helias is 13-0, the #1 seed in District 5, and the top-rated team in Class 5. Its defense allows 11.5 points a game. It went 6-0 against Quad 1 opponents, and only once all season did a game come within a score: 22-19 against Smith-Cotton. Helias beat Glendale 52-13, Camdenton 30-8, Republic 26-16, and Grain Valley 37-18 in the semifinal. It has beaten its projection in four of its last five games, so it's playing its best football right now.",
+        "Cardinal Ritter's 9-5 record is the product of one of the most aggressive schedules in the state. The Lions played Knoxville Catholic (Tennessee), Millard South (Nebraska), and St. James (Virginia), and lost 49-48 to De Smet and 38-12 to Jackson. They came out of District 3 as the #4 seed, so they needed five playoff wins to get here. They won them by an average of 31 points: 66-0, 36-21, 60-33, 30-15, and 62-30 over Eureka in the semifinal. Ritter has the #1 offense in Class 5 at 35.7 points a game, and its program was rated #1 statewide as recently as 2024.",
+        "Ritter's defense is the question. It ranks 7th in Class 5 and allowed 28.0 points a game, though partly because of who it played. Helias's offense ranks 5th in the class and has scored 26 or more in every playoff game, so this comes down to whether Ritter can get enough stops. If Ritter's offense plays the way it did against Eureka, Helias's defense will face its toughest test of the year.",
+        "The series favors Ritter: 4-1 since 2018, including a 30-29 game in 2023. But Helias's one win, 27-18 in 2020, came during its last title season. Helias is 3-7 in title games, which is ten trips to the final with only three titles, and it finished runner-up as recently as 2024. Ritter is 2-2 and won back-to-back titles in 2022 (Class 3) and 2023 (Class 5). There's no clear favorite here."
+      ]
+    },
+    "class-1": {
+      "headline": "Salisbury's perfect season meets Thayer's tougher road",
+      "byline": "All MO Sports",
+      "paragraphs": [
+        "The unbeaten team is the underdog, and the gap is wide. Salisbury is 13-0, and Thayer has three losses. But the ratings put Thayer #2 in Class 1 and Salisbury #3, and #71 vs #123 statewide. The difference is who each team played.",
+        "Salisbury has been overwhelming. It has outscored opponents by 41.8 points a game, more than any other finalist, and allows just 10.1. As the #1 seed in District 7, it won 64-0, 60-12, 22-0 over Putnam County, and 42-14 over East Buchanan in the semifinal. The concern is schedule. Salisbury's schedule ranks 40th of 42 in Class 1. It played one Quad 1 opponent all year and went 10-0 against Quads 3 and 4. This team is near the best rating Salisbury has had since 2010, but it hasn't been tested.",
+        "Thayer has been. It has the #1 defense and #2 offense in Class 1 and played the class's #7 schedule. Its losses all came against good teams: Gravette from Arkansas (45-8), Mountain Grove from Class 3 (28-14), and Liberty (Mountain View) in a 28-26 game. Thayer is 3-2 against Quad 1 opponents and 7-0 against everyone else. As the #1 seed in District 1, it beat Hayti 54-0, Portageville 66-20, Louisiana 37-20, and Tipton 52-26 in the semifinal. Thayer has had 14 winning seasons in the last 16, and with 168 students it ranks #11 statewide in Size-Adjusted Rankings.",
+        "The key number is the scoring gap. Thayer's offense rating is about 8.5 points better than Salisbury's, and its defense about 8.5 points better as well. That's why the model sees a 17-point game. Salisbury's best counter is its own defense, which shut out two of four playoff opponents. If it holds Thayer near 20, Salisbury's offense has a real chance.",
+        "One of these programs will end a long wait. Thayer has reached four Final Fours (the last in 2021) but is 0-2 in title games, losing in 2007 and 2008. Salisbury's only title came in 1997, and this is its first title game since. The model favors Thayer, but Salisbury hasn't lost yet."
+      ]
+    },
+    "class-3": {
+      "headline": "St. Pius X vs St. Pius X: the Warriors' defense against the Lancers' offense",
+      "byline": "All MO Sports",
+      "paragraphs": [
+        "The weekend ends with two schools named St. Pius X, from opposite sides of the state, and two different kinds of season. The Warriors from Kansas City are the best team in Class 3 by a wide margin. The Lancers from Festus are in their second straight title game, with an offense that can score with anyone.",
+        "The Warriors are #1 in Class 3 in offense, defense, and overall, and this is their best season by rating since 2010 (#12 statewide). They played the toughest schedule in Class 3 and went 7-2 against Quad 1 opponents. Their losses were to Kearney, the state's #1 team, and a 34-28 game against De Smet. They also beat Rockhurst 23-17. The Warriors are 3-1 in one-score games. After winning District 8 as its #1 seed, they beat Chillicothe 49-0, Maryville 49-35, and Pembroke Hill 54-13, then won a tough 20-14 semifinal over Cassville.",
+        "The Lancers are a high-scoring team. They average 44.4 points a game, the most in this matchup, and their playoff run produced 40, 44, 48, and 62 points. The 62-41 semifinal over MICDS was one of the wildest games of the postseason. The defense is the concern. It ranks 9th in Class 3 and allows 20.8 points a game. The Lancers' three losses were to Gibson Southern (37-21), Farmington (41-20), and Valle Catholic (52-6). Valle is the same team Lamar shut out in the Class 2 semifinal. The Lancers are 2-2 against Quad 1 opponents.",
+        "The teams met in the 2025 regular season, and the Warriors won 48-20. The model sees a similar game this time. The Lancers' offense rating trails the Warriors' by 11 points, and their defense rating trails by 21. For the Lancers to keep up, they have to score in the 40s against a defense that hasn't allowed that many all season.",
+        "The Lancers are in only their second Final Four, and second title game, after finishing runner-up in Class 2 in 2025. They're still looking for the program's first state championship, now one class up. The Warriors have four titles but none since 2002, and their last Final Four came in 2023. The Warriors haven't won a title in 24 years and the Lancers have never won one, so either way the drought ends Saturday night."
+      ]
+    }
+  }
+}
