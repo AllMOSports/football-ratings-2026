@@ -154,7 +154,8 @@ def main():
                 break
         if not rec:
             return {"final_fours": 0, "title_games": 0, "title_wins": 0, "titles": 0, "last_title": None,
-                    "last_title_game": None, "title_years": [], "runner_years": []}
+                    "last_title_game": None, "title_years": [], "runner_years": [],
+                    "title_games_c": [], "runner_games_c": []}
         def years(key):
             return sorted({int(str(y["year"])[:4]) for y in rec.get(key, {}).get("years", [])})
         titles, runner = years("state_championships"), years("runner_up_finishes")
@@ -165,6 +166,10 @@ def main():
             "titles": len(titles), "last_title": titles[-1] if titles else None,
             "last_title_game": finals_years[-1] if finals_years else None,
             "title_years": titles, "runner_years": runner,
+            # (year, class) pairs, so a "rematch of a title game" is only claimed when both
+            # teams were in the same class's final that year
+            "title_games_c": sorted({(int(str(y["year"])[:4]), y.get("class")) for y in rec.get("state_championships", {}).get("years", [])}),
+            "runner_games_c": sorted({(int(str(y["year"])[:4]), y.get("class")) for y in rec.get("runner_up_finishes", {}).get("years", [])}),
         }
 
     def team_block(name, color):
@@ -242,6 +247,9 @@ def main():
                 out.append({"icon": "flame", "text": f"{t['name']} puts a {t['record']} record on the line"})
             if h["last_title"] == SEASON - 1:
                 out.append({"icon": "trophy", "text": f"{t['name']} is the defending champion"})
+            if (SEASON - 1) in h["runner_years"]:
+                cls_prev = next((c for y, c in h["runner_games_c"] if y == SEASON - 1), "")
+                out.append({"icon": "repeat", "text": f"{t['name']} is back after finishing runner-up in {cls_prev} in {SEASON - 1}".replace(" in  in", " in")})
             if h["title_games"] == 0:
                 out.append({"icon": "star", "text": f"{t['name']}'s first state title game"})
             elif h["last_title_game"] and SEASON - h["last_title_game"] >= 10 and h["last_title_game"] != h["last_title"]:
@@ -249,11 +257,13 @@ def main():
             if h["titles"] and h["last_title"] and SEASON - h["last_title"] >= 15:
                 out.append({"icon": "clock", "text": f"{t['name']} chasing its first title since {h['last_title']}"})
         ha, hb = A["history_raw"], B["history_raw"]
-        rematch = sorted((set(ha["title_years"]) & set(hb["runner_years"])) | (set(hb["title_years"]) & set(ha["runner_years"])))
+        ta, ra_ = set(map(tuple, ha["title_games_c"])), set(map(tuple, ha["runner_games_c"]))
+        tb, rb_ = set(map(tuple, hb["title_games_c"])), set(map(tuple, hb["runner_games_c"]))
+        rematch = sorted((ta & rb_) | (tb & ra_))
         if rematch:
-            y = rematch[-1]
-            champ = A["name"] if y in ha["title_years"] else B["name"]
-            out.insert(0, {"icon": "repeat", "text": f"Rematch of the {y} title game, won by {champ}"})
+            y, c = rematch[-1]
+            champ = A["name"] if (y, c) in ta else B["name"]
+            out.insert(0, {"icon": "repeat", "text": f"Rematch of the {y} {c} title game, won by {champ}"})
         meet = [x for x in tg[A["name"]] if x["opp"] == B["name"]]
         if meet:
             x = meet[0]
