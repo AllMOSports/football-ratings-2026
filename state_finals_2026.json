@@ -355,7 +355,7 @@
    "storylines": [
     {
      "icon": "repeat",
-     "text": "Rematch of the 2025 title game, won by Kearney"
+     "text": "Lift for Life Academy Charter is back after finishing runner-up in Class 3 in 2025"
     },
     {
      "icon": "flame",
@@ -826,6 +826,10 @@
    },
    "upset_note": "St. Pius X (Festus) is 0-1 in state title games. St. Pius X (Kansas City) is 4-4 in state title games.",
    "storylines": [
+    {
+     "icon": "repeat",
+     "text": "St. Pius X (Festus) is back after finishing runner-up in Class 2 in 2025"
+    },
     {
      "icon": "clock",
      "text": "St. Pius X (Kansas City) chasing its first title since 2002"
