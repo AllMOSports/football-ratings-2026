@@ -45,10 +45,6 @@
     {
      "icon": "chart-line",
      "text": "Top-10 clash: #3 vs #4 statewide"
-    },
-    {
-     "icon": "info-circle",
-     "text": "Rockhurst has beaten its projection in 4 of its last 5 games"
     }
    ],
    "teams": {
@@ -80,6 +76,11 @@
        "rd": "SF",
        "opp": "Blue Springs",
        "score": "35-14"
+      },
+      {
+       "rd": "PO",
+       "opp": "Jackson",
+       "score": "21-28"
       }
      ],
      "history": {
@@ -117,6 +118,11 @@
        "rd": "SF",
        "opp": "SLUH",
        "score": "42-24"
+      },
+      {
+       "rd": "PO",
+       "opp": "Rockhurst",
+       "score": "28-21"
       }
      ],
      "history": {
@@ -179,8 +185,8 @@
     }
    ],
    "keys": {
-    "a": "The #1 defense in Class 6, allowing 19.4 points a game. Winning playoff games by 8.8 points on average.",
-    "b": "The #5 defense in Class 6, allowing 11.1 points a game. Winning playoff games by 29.2 points on average."
+    "a": "The #1 defense in Class 6, allowing 19.4 points a game. Winning playoff games by 5.6 points on average.",
+    "b": "The #5 defense in Class 6, allowing 11.1 points a game. Winning playoff games by 24.8 points on average."
    },
    "links": []
   },
@@ -214,10 +220,6 @@
     {
      "icon": "repeat",
      "text": "Rematch: Lamar won the Fri, Dec 4 meeting 27-16"
-    },
-    {
-     "icon": "info-circle",
-     "text": "Centralia is #53 statewide, its best rating since 2010"
     }
    ],
    "teams": {
@@ -249,6 +251,11 @@
        "rd": "SF",
        "opp": "Blair Oaks",
        "score": "14-7"
+      },
+      {
+       "rd": "PO",
+       "opp": "Lamar",
+       "score": "16-27"
       }
      ],
      "history": {
@@ -286,6 +293,11 @@
        "rd": "SF",
        "opp": "Valle Catholic",
        "score": "28-0"
+      },
+      {
+       "rd": "PO",
+       "opp": "Centralia",
+       "score": "27-16"
       }
      ],
      "history": {
@@ -342,8 +354,8 @@
    ],
    "common": [],
    "keys": {
-    "a": "The #4 defense in Class 2, allowing 15.2 points a game. Winning playoff games by 26.8 points on average.",
-    "b": "Top-3 offense (#2) and defense (#1) in Class 2. Winning playoff games by 43.0 points on average."
+    "a": "The #4 defense in Class 2, allowing 15.2 points a game. Winning playoff games by 19.2 points on average.",
+    "b": "Top-3 offense (#2) and defense (#1) in Class 2. Winning playoff games by 36.6 points on average."
    },
    "links": []
   },
@@ -381,10 +393,6 @@
     {
      "icon": "repeat",
      "text": "Rematch: Kearney won the Fri, Dec 4 meeting 11-8"
-    },
-    {
-     "icon": "info-circle",
-     "text": "Lift for Life Academy Charter is #45 statewide, its best rating since 2010"
     }
    ],
    "teams": {
@@ -416,6 +424,11 @@
        "rd": "SF",
        "opp": "Festus",
        "score": "20-0"
+      },
+      {
+       "rd": "PO",
+       "opp": "Kearney",
+       "score": "8-11"
       }
      ],
      "history": {
@@ -453,6 +466,11 @@
        "rd": "SF",
        "opp": "Warrensburg",
        "score": "59-21"
+      },
+      {
+       "rd": "PO",
+       "opp": "Lift for Life Academy Charter",
+       "score": "11-8"
       }
      ],
      "history": {
@@ -509,8 +527,8 @@
    ],
    "common": [],
    "keys": {
-    "a": "The #2 defense in Class 4, allowing 14.1 points a game. Winning playoff games by 20.5 points on average.",
-    "b": "Top-3 offense (#1) and defense (#1) in Class 4. Winning playoff games by 37.2 points on average."
+    "a": "The #2 defense in Class 4, allowing 14.1 points a game. Winning playoff games by 15.8 points on average.",
+    "b": "Top-3 offense (#1) and defense (#1) in Class 4. Winning playoff games by 30.4 points on average."
    },
    "links": []
   },
@@ -572,6 +590,11 @@
        "rd": "SF",
        "opp": "Eureka",
        "score": "62-30"
+      },
+      {
+       "rd": "PO",
+       "opp": "Helias Catholic",
+       "score": "30-6"
       }
      ],
      "history": {
@@ -609,6 +632,11 @@
        "rd": "SF",
        "opp": "Grain Valley",
        "score": "37-18"
+      },
+      {
+       "rd": "PO",
+       "opp": "Cardinal Ritter",
+       "score": "6-30"
       }
      ],
      "history": {
@@ -665,8 +693,8 @@
    ],
    "common": [],
    "keys": {
-    "a": "The #1 offense in Class 5, scoring 35.3 points a game. Winning playoff games by 31.0 points on average.",
-    "b": "The #1 defense in Class 5, allowing 12.9 points a game. Winning playoff games by 22.5 points on average."
+    "a": "The #1 offense in Class 5, scoring 35.3 points a game. Winning playoff games by 29.8 points on average.",
+    "b": "The #1 defense in Class 5, allowing 12.9 points a game. Winning playoff games by 13.2 points on average."
    },
    "links": []
   },
@@ -731,6 +759,11 @@
        "rd": "SF",
        "opp": "East Buchanan",
        "score": "42-14"
+      },
+      {
+       "rd": "PO",
+       "opp": "Thayer",
+       "score": "14-22"
       }
      ],
      "history": {
@@ -768,6 +801,11 @@
        "rd": "SF",
        "opp": "Tipton with Bunceton",
        "score": "52-26"
+      },
+      {
+       "rd": "PO",
+       "opp": "Salisbury",
+       "score": "22-14"
       }
      ],
      "history": {
@@ -824,8 +862,8 @@
    ],
    "common": [],
    "keys": {
-    "a": "The #5 defense in Class 1, allowing 10.9 points a game. Winning playoff games by 40.5 points on average.",
-    "b": "Top-3 offense (#2) and defense (#1) in Class 1. Winning playoff games by 35.8 points on average."
+    "a": "The #5 defense in Class 1, allowing 10.9 points a game. Winning playoff games by 30.8 points on average.",
+    "b": "Top-3 offense (#2) and defense (#1) in Class 1. Winning playoff games by 30.2 points on average."
    },
    "links": []
   },
@@ -859,10 +897,6 @@
     {
      "icon": "repeat",
      "text": "Rematch: St. Pius X (Kansas City) won the Sat, Dec 5 meeting 49-6"
-    },
-    {
-     "icon": "info-circle",
-     "text": "St. Pius X (Festus) is #64 statewide, its best rating since 2010"
     }
    ],
    "teams": {
@@ -894,6 +928,11 @@
        "rd": "SF",
        "opp": "MICDS",
        "score": "62-41"
+      },
+      {
+       "rd": "PO",
+       "opp": "St. Pius X (Kansas City)",
+       "score": "6-49"
       }
      ],
      "history": {
@@ -931,6 +970,11 @@
        "rd": "SF",
        "opp": "Cassville",
        "score": "20-14"
+      },
+      {
+       "rd": "PO",
+       "opp": "St. Pius X (Festus)",
+       "score": "49-6"
       }
      ],
      "history": {
@@ -987,8 +1031,8 @@
    ],
    "common": [],
    "keys": {
-    "a": "Winning playoff games by 26.5 points on average.",
-    "b": "Top-3 offense (#1) and defense (#1) in Class 3. Winning playoff games by 27.5 points on average."
+    "a": "Winning playoff games by 12.6 points on average.",
+    "b": "Top-3 offense (#1) and defense (#1) in Class 3. Winning playoff games by 30.6 points on average."
    },
    "links": []
   }
