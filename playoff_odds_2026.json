@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-01T01:33:45",
+  "generated": "2026-12-07T14:08:21",
   "ratings_last_updated": "November 30, 2026 at 02:17 PM",
   "simulations": 10000,
   "sigma": 16.0,
   "remaining_games_simulated": 0,
-  "playoff_results_locked": 287,
+  "playoff_results_locked": 293,
   "state_bracket_order": {
     "1": [
       1,
@@ -82,22 +82,8 @@
           "final_four_display": ">99%",
           "state_final": 1.0,
           "state_final_display": ">99%",
-          "state_title": 0.8562,
-          "state_title_display": "86%"
-        },
-        {
-          "team": "Salisbury",
-          "district": 7,
-          "record": "9-0",
-          "ovr_rating": 4.06,
-          "district_title": 1.0,
-          "district_title_display": ">99%",
-          "final_four": 1.0,
-          "final_four_display": ">99%",
-          "state_final": 1.0,
-          "state_final_display": ">99%",
-          "state_title": 0.1438,
-          "state_title_display": "14%"
+          "state_title": 1.0,
+          "state_title_display": ">99%"
         },
         {
           "team": "Tipton with Bunceton",
@@ -124,6 +110,20 @@
           "final_four_display": ">99%",
           "state_final": 0.0,
           "state_final_display": "0%",
+          "state_title": 0.0,
+          "state_title_display": "0%"
+        },
+        {
+          "team": "Salisbury",
+          "district": 7,
+          "record": "9-0",
+          "ovr_rating": 4.06,
+          "district_title": 1.0,
+          "district_title_display": ">99%",
+          "final_four": 1.0,
+          "final_four_display": ">99%",
+          "state_final": 1.0,
+          "state_final_display": ">99%",
           "state_title": 0.0,
           "state_title_display": "0%"
         },
@@ -675,22 +675,8 @@
           "final_four_display": ">99%",
           "state_final": 1.0,
           "state_final_display": ">99%",
-          "state_title": 0.8872,
-          "state_title_display": "89%"
-        },
-        {
-          "team": "Centralia",
-          "district": 7,
-          "record": "9-0",
-          "ovr_rating": 29.14,
-          "district_title": 1.0,
-          "district_title_display": ">99%",
-          "final_four": 1.0,
-          "final_four_display": ">99%",
-          "state_final": 1.0,
-          "state_final_display": ">99%",
-          "state_title": 0.1128,
-          "state_title_display": "11%"
+          "state_title": 1.0,
+          "state_title_display": ">99%"
         },
         {
           "team": "Blair Oaks",
@@ -707,13 +693,27 @@
           "state_title_display": "0%"
         },
         {
+          "team": "Centralia",
+          "district": 7,
+          "record": "9-0",
+          "ovr_rating": 29.14,
+          "district_title": 1.0,
+          "district_title_display": ">99%",
+          "final_four": 1.0,
+          "final_four_display": ">99%",
+          "state_final": 1.0,
+          "state_final_display": ">99%",
+          "state_title": 0.0,
+          "state_title_display": "0%"
+        },
+        {
           "team": "Valle Catholic",
           "district": 2,
           "record": "9-0",
           "ovr_rating": 42.71,
           "district_title": 1.0,
           "district_title_display": ">99%",
-          "final_four": 0.9987,
+          "final_four": 0.9989,
           "final_four_display": ">99%",
           "state_final": 0.0,
           "state_final_display": "0%",
@@ -725,9 +725,9 @@
           "district": 1,
           "record": "7-2",
           "ovr_rating": 0.09,
-          "district_title": 0.3716,
-          "district_title_display": "37%",
-          "final_four": 0.0013,
+          "district_title": 0.3567,
+          "district_title_display": "36%",
+          "final_four": 0.0011,
           "final_four_display": "<1%",
           "state_final": 0.0,
           "state_final_display": "0%",
@@ -767,7 +767,7 @@
           "district": 6,
           "record": "6-3",
           "ovr_rating": -14.38,
-          "district_title": 0.8764,
+          "district_title": 0.8825,
           "district_title_display": "88%",
           "final_four": 0.0,
           "final_four_display": "0%",
@@ -781,8 +781,8 @@
           "district": 1,
           "record": "7-2",
           "ovr_rating": 3.19,
-          "district_title": 0.6283,
-          "district_title_display": "63%",
+          "district_title": 0.6429,
+          "district_title_display": "64%",
           "final_four": 0.0,
           "final_four_display": "0%",
           "state_final": 0.0,
@@ -795,7 +795,7 @@
           "district": 6,
           "record": "4-5",
           "ovr_rating": -22.61,
-          "district_title": 0.1226,
+          "district_title": 0.1163,
           "district_title_display": "12%",
           "final_four": 0.0,
           "final_four_display": "0%",
@@ -809,7 +809,7 @@
           "district": 6,
           "record": "4-4",
           "ovr_rating": -32.32,
-          "district_title": 0.001,
+          "district_title": 0.0011,
           "district_title_display": "<1%",
           "final_four": 0.0,
           "final_four_display": "0%",
@@ -823,6 +823,20 @@
           "district": 1,
           "record": "5-3",
           "ovr_rating": -16.2,
+          "district_title": 0.0004,
+          "district_title_display": "<1%",
+          "final_four": 0.0,
+          "final_four_display": "0%",
+          "state_final": 0.0,
+          "state_final_display": "0%",
+          "state_title": 0.0,
+          "state_title_display": "0%"
+        },
+        {
+          "team": "KIPP KC Legacy",
+          "district": 6,
+          "record": "4-5",
+          "ovr_rating": -59.17,
           "district_title": 0.0001,
           "district_title_display": "<1%",
           "final_four": 0.0,
@@ -1225,20 +1239,6 @@
           "state_title_display": "0%"
         },
         {
-          "team": "KIPP KC Legacy",
-          "district": 6,
-          "record": "4-5",
-          "ovr_rating": -59.17,
-          "district_title": 0.0,
-          "district_title_display": "0%",
-          "final_four": 0.0,
-          "final_four_display": "0%",
-          "state_final": 0.0,
-          "state_final_display": "0%",
-          "state_title": 0.0,
-          "state_title_display": "0%"
-        },
-        {
           "team": "Lexington",
           "district": 6,
           "record": "0-9",
@@ -1436,8 +1436,8 @@
           "final_four_display": ">99%",
           "state_final": 1.0,
           "state_final_display": ">99%",
-          "state_title": 0.9786,
-          "state_title_display": "98%"
+          "state_title": 1.0,
+          "state_title_display": ">99%"
         },
         {
           "team": "St. Pius X (Festus)",
@@ -1450,8 +1450,8 @@
           "final_four_display": ">99%",
           "state_final": 1.0,
           "state_final_display": ">99%",
-          "state_title": 0.0214,
-          "state_title_display": "2%"
+          "state_title": 0.0,
+          "state_title_display": "0%"
         },
         {
           "team": "MICDS",
@@ -2197,22 +2197,8 @@
           "final_four_display": ">99%",
           "state_final": 1.0,
           "state_final_display": ">99%",
-          "state_title": 0.9918,
-          "state_title_display": "99%"
-        },
-        {
-          "team": "Lift for Life Academy Charter",
-          "district": 3,
-          "record": "3-6",
-          "ovr_rating": 33.85,
-          "district_title": 1.0,
-          "district_title_display": ">99%",
-          "final_four": 1.0,
-          "final_four_display": ">99%",
-          "state_final": 1.0,
-          "state_final_display": ">99%",
-          "state_title": 0.0082,
-          "state_title_display": "1%"
+          "state_title": 1.0,
+          "state_title_display": ">99%"
         },
         {
           "team": "Festus",
@@ -2225,6 +2211,20 @@
           "final_four_display": ">99%",
           "state_final": 0.0,
           "state_final_display": "0%",
+          "state_title": 0.0,
+          "state_title_display": "0%"
+        },
+        {
+          "team": "Lift for Life Academy Charter",
+          "district": 3,
+          "record": "3-6",
+          "ovr_rating": 33.85,
+          "district_title": 1.0,
+          "district_title_display": ">99%",
+          "final_four": 1.0,
+          "final_four_display": ">99%",
+          "state_final": 1.0,
+          "state_final_display": ">99%",
           "state_title": 0.0,
           "state_title_display": "0%"
         },
@@ -2948,20 +2948,6 @@
       "class": 5,
       "teams": [
         {
-          "team": "Helias Catholic",
-          "district": 5,
-          "record": "9-0",
-          "ovr_rating": 53.65,
-          "district_title": 1.0,
-          "district_title_display": ">99%",
-          "final_four": 1.0,
-          "final_four_display": ">99%",
-          "state_final": 1.0,
-          "state_final_display": ">99%",
-          "state_title": 0.5383,
-          "state_title_display": "54%"
-        },
-        {
           "team": "Cardinal Ritter",
           "district": 3,
           "record": "4-5",
@@ -2972,8 +2958,8 @@
           "final_four_display": ">99%",
           "state_final": 1.0,
           "state_final_display": ">99%",
-          "state_title": 0.4617,
-          "state_title_display": "46%"
+          "state_title": 1.0,
+          "state_title_display": ">99%"
         },
         {
           "team": "Eureka",
@@ -2986,6 +2972,20 @@
           "final_four_display": ">99%",
           "state_final": 0.0,
           "state_final_display": "0%",
+          "state_title": 0.0,
+          "state_title_display": "0%"
+        },
+        {
+          "team": "Helias Catholic",
+          "district": 5,
+          "record": "9-0",
+          "ovr_rating": 53.65,
+          "district_title": 1.0,
+          "district_title_display": ">99%",
+          "final_four": 1.0,
+          "final_four_display": ">99%",
+          "state_final": 1.0,
+          "state_final_display": ">99%",
           "state_title": 0.0,
           "state_title_display": "0%"
         },
@@ -3719,22 +3719,8 @@
           "final_four_display": ">99%",
           "state_final": 1.0,
           "state_final_display": ">99%",
-          "state_title": 0.5682,
-          "state_title_display": "57%"
-        },
-        {
-          "team": "Rockhurst",
-          "district": 7,
-          "record": "5-4",
-          "ovr_rating": 67.72,
-          "district_title": 1.0,
-          "district_title_display": ">99%",
-          "final_four": 1.0,
-          "final_four_display": ">99%",
-          "state_final": 1.0,
-          "state_final_display": ">99%",
-          "state_title": 0.4318,
-          "state_title_display": "43%"
+          "state_title": 1.0,
+          "state_title_display": ">99%"
         },
         {
           "team": "SLUH",
@@ -3761,6 +3747,20 @@
           "final_four_display": ">99%",
           "state_final": 0.0,
           "state_final_display": "0%",
+          "state_title": 0.0,
+          "state_title_display": "0%"
+        },
+        {
+          "team": "Rockhurst",
+          "district": 7,
+          "record": "5-4",
+          "ovr_rating": 67.72,
+          "district_title": 1.0,
+          "district_title_display": ">99%",
+          "final_four": 1.0,
+          "final_four_display": ">99%",
+          "state_final": 1.0,
+          "state_final_display": ">99%",
           "state_title": 0.0,
           "state_title_display": "0%"
         },
