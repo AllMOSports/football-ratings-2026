@@ -18,8 +18,11 @@
    "time": "11:00 AM",
    "venue": "Spratt Memorial Stadium, St. Joseph",
    "stream_url": "",
-   "status": "upcoming",
-   "final": null,
+   "status": "final",
+   "final": {
+    "a": 21,
+    "b": 28
+   },
    "proj": {
     "a": 21,
     "b": 24,
@@ -33,7 +36,11 @@
     },
     {
      "icon": "flame",
-     "text": "Jackson puts a 13-0 record on the line"
+     "text": "Jackson puts a 14-0 record on the line"
+    },
+    {
+     "icon": "repeat",
+     "text": "Rematch: Jackson won the Fri, Dec 4 meeting 28-21"
     },
     {
      "icon": "chart-line",
@@ -50,9 +57,9 @@
      "short": "ROCK",
      "slug": "rockhurst",
      "color": "#1f4fb0",
-     "record": "9-4",
+     "record": "9-5",
      "rank_label": "#3 in Class 6 · #4 statewide",
-     "form": "WWWWW",
+     "form": "WWWWL",
      "path": [
       {
        "rd": "DSF",
@@ -87,7 +94,7 @@
      "short": "JACK",
      "slug": "jackson",
      "color": "#d00f0f",
-     "record": "13-0",
+     "record": "14-0",
      "rank_label": "#2 in Class 6 · #3 statewide",
      "form": "WWWWW",
      "path": [
@@ -123,20 +130,20 @@
    "tape": [
     {
      "label": "Points per game",
-     "a": 23.9,
-     "b": 46.4,
+     "a": 23.7,
+     "b": 45.1,
      "higher_better": true
     },
     {
      "label": "Points allowed",
-     "a": 18.7,
-     "b": 10.4,
+     "a": 19.4,
+     "b": 11.1,
      "higher_better": false
     },
     {
      "label": "Avg margin",
-     "a": 5.2,
-     "b": 36.0,
+     "a": 4.4,
+     "b": 33.9,
      "higher_better": true
     },
     {
@@ -160,7 +167,7 @@
     {
      "label": "Schedule rank in class",
      "a": 1,
-     "b": 19,
+     "b": 18,
      "higher_better": false
     }
    ],
@@ -172,8 +179,8 @@
     }
    ],
    "keys": {
-    "a": "The #1 defense in Class 6, allowing 18.7 points a game. Winning playoff games by 8.8 points on average.",
-    "b": "The #5 defense in Class 6, allowing 10.4 points a game. Winning playoff games by 29.2 points on average."
+    "a": "The #1 defense in Class 6, allowing 19.4 points a game. Winning playoff games by 8.8 points on average.",
+    "b": "The #5 defense in Class 6, allowing 11.1 points a game. Winning playoff games by 29.2 points on average."
    },
    "links": []
   },
@@ -184,8 +191,11 @@
    "time": "3:00 PM",
    "venue": "Spratt Memorial Stadium, St. Joseph",
    "stream_url": "",
-   "status": "upcoming",
-   "final": null,
+   "status": "final",
+   "final": {
+    "a": 16,
+    "b": 27
+   },
    "proj": {
     "a": 14,
     "b": 35,
@@ -194,16 +204,16 @@
    "upset_note": "Centralia is 1-1 in state title games. Lamar is 10-2 in state title games.",
    "storylines": [
     {
-     "icon": "flame",
-     "text": "Centralia puts a 13-0 record on the line"
-    },
-    {
      "icon": "clock",
      "text": "Centralia chasing its first title since 2003"
     },
     {
      "icon": "flame",
-     "text": "Lamar puts a 13-0 record on the line"
+     "text": "Lamar puts a 14-0 record on the line"
+    },
+    {
+     "icon": "repeat",
+     "text": "Rematch: Lamar won the Fri, Dec 4 meeting 27-16"
     },
     {
      "icon": "info-circle",
@@ -216,9 +226,9 @@
      "short": "CENT",
      "slug": "centralia",
      "color": "#4a4f57",
-     "record": "13-0",
+     "record": "13-1",
      "rank_label": "#4 in Class 2 · #53 statewide",
-     "form": "WWWWW",
+     "form": "WWWWL",
      "path": [
       {
        "rd": "DSF",
@@ -253,7 +263,7 @@
      "short": "LAMA",
      "slug": "lamar",
      "color": "#d63a24",
-     "record": "13-0",
+     "record": "14-0",
      "rank_label": "#1 in Class 2 · #19 statewide",
      "form": "WWWWW",
      "path": [
@@ -289,20 +299,20 @@
    "tape": [
     {
      "label": "Points per game",
-     "a": 44.3,
-     "b": 43.7,
+     "a": 42.3,
+     "b": 42.5,
      "higher_better": true
     },
     {
      "label": "Points allowed",
-     "a": 14.3,
-     "b": 12.0,
+     "a": 15.2,
+     "b": 12.3,
      "higher_better": false
     },
     {
      "label": "Avg margin",
-     "a": 30.0,
-     "b": 31.7,
+     "a": 27.1,
+     "b": 30.2,
      "higher_better": true
     },
     {
@@ -325,14 +335,14 @@
     },
     {
      "label": "Schedule rank in class",
-     "a": 14,
+     "a": 10,
      "b": 2,
      "higher_better": false
     }
    ],
    "common": [],
    "keys": {
-    "a": "The #4 defense in Class 2, allowing 14.3 points a game. Winning playoff games by 26.8 points on average.",
+    "a": "The #4 defense in Class 2, allowing 15.2 points a game. Winning playoff games by 26.8 points on average.",
     "b": "Top-3 offense (#2) and defense (#1) in Class 2. Winning playoff games by 43.0 points on average."
    },
    "links": []
@@ -344,8 +354,11 @@
    "time": "7:00 PM",
    "venue": "Spratt Memorial Stadium, St. Joseph",
    "stream_url": "",
-   "status": "upcoming",
-   "final": null,
+   "status": "final",
+   "final": {
+    "a": 8,
+    "b": 11
+   },
    "proj": {
     "a": 0,
     "b": 38,
@@ -359,11 +372,15 @@
     },
     {
      "icon": "flame",
-     "text": "Kearney puts a 13-0 record on the line"
+     "text": "Kearney puts a 14-0 record on the line"
     },
     {
      "icon": "trophy",
      "text": "Kearney is the defending champion"
+    },
+    {
+     "icon": "repeat",
+     "text": "Rematch: Kearney won the Fri, Dec 4 meeting 11-8"
     },
     {
      "icon": "info-circle",
@@ -376,9 +393,9 @@
      "short": "LFL",
      "slug": "lift-for-life-academy-charter",
      "color": "#c8102e",
-     "record": "7-6",
+     "record": "7-7",
      "rank_label": "#3 in Class 4 · #45 statewide",
-     "form": "WWWWW",
+     "form": "WWWWL",
      "path": [
       {
        "rd": "DSF",
@@ -413,7 +430,7 @@
      "short": "KEAR",
      "slug": "kearney",
      "color": "#6b1fa0",
-     "record": "13-0",
+     "record": "14-0",
      "rank_label": "#1 in Class 4 · #1 statewide",
      "form": "WWWWW",
      "path": [
@@ -449,20 +466,20 @@
    "tape": [
     {
      "label": "Points per game",
-     "a": 18.5,
-     "b": 48.2,
+     "a": 17.8,
+     "b": 45.6,
      "higher_better": true
     },
     {
      "label": "Points allowed",
-     "a": 14.4,
-     "b": 7.0,
+     "a": 14.1,
+     "b": 7.1,
      "higher_better": false
     },
     {
      "label": "Avg margin",
-     "a": 4.2,
-     "b": 41.2,
+     "a": 3.6,
+     "b": 38.5,
      "higher_better": true
     },
     {
@@ -492,7 +509,7 @@
    ],
    "common": [],
    "keys": {
-    "a": "The #2 defense in Class 4, allowing 14.4 points a game. Winning playoff games by 20.5 points on average.",
+    "a": "The #2 defense in Class 4, allowing 14.1 points a game. Winning playoff games by 20.5 points on average.",
     "b": "Top-3 offense (#1) and defense (#1) in Class 4. Winning playoff games by 37.2 points on average."
    },
    "links": []
@@ -504,8 +521,11 @@
    "time": "11:00 AM",
    "venue": "Spratt Memorial Stadium, St. Joseph",
    "stream_url": "",
-   "status": "upcoming",
-   "final": null,
+   "status": "final",
+   "final": {
+    "a": 30,
+    "b": 6
+   },
    "proj": {
     "a": 24,
     "b": 28,
@@ -514,12 +534,8 @@
    "upset_note": "Cardinal Ritter is 2-2 in state title games. Helias Catholic is 3-7 in state title games.",
    "storylines": [
     {
-     "icon": "flame",
-     "text": "Helias Catholic puts a 13-0 record on the line"
-    },
-    {
-     "icon": "history",
-     "text": "Series since 2018: Cardinal Ritter leads 4-1"
+     "icon": "repeat",
+     "text": "Rematch: Cardinal Ritter won the Sat, Dec 5 meeting 30-6"
     }
    ],
    "teams": {
@@ -528,7 +544,7 @@
      "short": "CR",
      "slug": "cardinal-ritter",
      "color": "#7a1414",
-     "record": "9-5",
+     "record": "10-5",
      "rank_label": "#2 in Class 5 · #16 statewide",
      "form": "WWWWW",
      "path": [
@@ -570,9 +586,9 @@
      "short": "HELI",
      "slug": "helias-catholic",
      "color": "#0c3c6c",
-     "record": "13-0",
+     "record": "13-1",
      "rank_label": "#1 in Class 5 · #14 statewide",
-     "form": "WWWWW",
+     "form": "WWWWL",
      "path": [
       {
        "rd": "DSF",
@@ -606,20 +622,20 @@
    "tape": [
     {
      "label": "Points per game",
-     "a": 35.7,
-     "b": 38.0,
+     "a": 35.3,
+     "b": 35.7,
      "higher_better": true
     },
     {
      "label": "Points allowed",
-     "a": 28.0,
-     "b": 11.5,
+     "a": 26.5,
+     "b": 12.9,
      "higher_better": false
     },
     {
      "label": "Avg margin",
-     "a": 7.7,
-     "b": 26.5,
+     "a": 8.8,
+     "b": 22.9,
      "higher_better": true
     },
     {
@@ -643,14 +659,14 @@
     {
      "label": "Schedule rank in class",
      "a": 1,
-     "b": 13,
+     "b": 12,
      "higher_better": false
     }
    ],
    "common": [],
    "keys": {
-    "a": "The #1 offense in Class 5, scoring 35.7 points a game. Winning playoff games by 31.0 points on average.",
-    "b": "The #1 defense in Class 5, allowing 11.5 points a game. Winning playoff games by 22.5 points on average."
+    "a": "The #1 offense in Class 5, scoring 35.3 points a game. Winning playoff games by 31.0 points on average.",
+    "b": "The #1 defense in Class 5, allowing 12.9 points a game. Winning playoff games by 22.5 points on average."
    },
    "links": []
   },
@@ -661,8 +677,11 @@
    "time": "3:00 PM",
    "venue": "Spratt Memorial Stadium, St. Joseph",
    "stream_url": "",
-   "status": "upcoming",
-   "final": null,
+   "status": "final",
+   "final": {
+    "a": 14,
+    "b": 22
+   },
    "proj": {
     "a": 21,
     "b": 38,
@@ -671,16 +690,16 @@
    "upset_note": "Salisbury is 1-0 in state title games. Thayer is 0-2 in state title games.",
    "storylines": [
     {
-     "icon": "flame",
-     "text": "Salisbury puts a 13-0 record on the line"
-    },
-    {
      "icon": "clock",
      "text": "Salisbury chasing its first title since 1997"
     },
     {
      "icon": "clock",
      "text": "Thayer's first title game since 2008"
+    },
+    {
+     "icon": "repeat",
+     "text": "Rematch: Thayer won the Sat, Dec 5 meeting 22-14"
     }
    ],
    "teams": {
@@ -689,9 +708,9 @@
      "short": "SALI",
      "slug": "salisbury",
      "color": "#5b3f7a",
-     "record": "13-0",
+     "record": "13-1",
      "rank_label": "#3 in Class 1 · #123 statewide",
-     "form": "WWWWW",
+     "form": "WWWWL",
      "path": [
       {
        "rd": "DSF",
@@ -726,9 +745,9 @@
      "short": "THAY",
      "slug": "thayer",
      "color": "#2b2b2b",
-     "record": "10-3",
+     "record": "11-3",
      "rank_label": "#2 in Class 1 · #71 statewide",
-     "form": "LWWWW",
+     "form": "WWWWW",
      "path": [
       {
        "rd": "DSF",
@@ -762,20 +781,20 @@
    "tape": [
     {
      "label": "Points per game",
-     "a": 51.8,
-     "b": 40.6,
+     "a": 49.1,
+     "b": 39.3,
      "higher_better": true
     },
     {
      "label": "Points allowed",
-     "a": 10.1,
-     "b": 18.3,
+     "a": 10.9,
+     "b": 18.0,
      "higher_better": false
     },
     {
      "label": "Avg margin",
-     "a": 41.8,
-     "b": 22.3,
+     "a": 38.2,
+     "b": 21.3,
      "higher_better": true
     },
     {
@@ -798,14 +817,14 @@
     },
     {
      "label": "Schedule rank in class",
-     "a": 40,
-     "b": 7,
+     "a": 36,
+     "b": 4,
      "higher_better": false
     }
    ],
    "common": [],
    "keys": {
-    "a": "The #5 defense in Class 1, allowing 10.1 points a game. Winning playoff games by 40.5 points on average.",
+    "a": "The #5 defense in Class 1, allowing 10.9 points a game. Winning playoff games by 40.5 points on average.",
     "b": "Top-3 offense (#2) and defense (#1) in Class 1. Winning playoff games by 35.8 points on average."
    },
    "links": []
@@ -817,8 +836,11 @@
    "time": "7:00 PM",
    "venue": "Spratt Memorial Stadium, St. Joseph",
    "stream_url": "",
-   "status": "upcoming",
-   "final": null,
+   "status": "final",
+   "final": {
+    "a": 6,
+    "b": 49
+   },
    "proj": {
     "a": 14,
     "b": 45,
@@ -835,8 +857,8 @@
      "text": "St. Pius X (Kansas City) chasing its first title since 2002"
     },
     {
-     "icon": "history",
-     "text": "Rematch from 2025: St. Pius X (Kansas City) won 48-20"
+     "icon": "repeat",
+     "text": "Rematch: St. Pius X (Kansas City) won the Sat, Dec 5 meeting 49-6"
     },
     {
      "icon": "info-circle",
@@ -849,9 +871,9 @@
      "short": "SPX F",
      "slug": "st-pius-x-festus",
      "color": "#b8893f",
-     "record": "10-3",
+     "record": "10-4",
      "rank_label": "#6 in Class 3 · #64 statewide",
-     "form": "LWWWW",
+     "form": "WWWWL",
      "path": [
       {
        "rd": "DSF",
@@ -886,7 +908,7 @@
      "short": "SPX KC",
      "slug": "st-pius-x-kansas-city",
      "color": "#0c54b4",
-     "record": "11-2",
+     "record": "12-2",
      "rank_label": "#1 in Class 3 · #12 statewide",
      "form": "WWWWW",
      "path": [
@@ -922,20 +944,20 @@
    "tape": [
     {
      "label": "Points per game",
-     "a": 44.4,
-     "b": 37.9,
+     "a": 41.6,
+     "b": 38.7,
      "higher_better": true
     },
     {
      "label": "Points allowed",
-     "a": 20.8,
-     "b": 15.8,
+     "a": 22.9,
+     "b": 15.1,
      "higher_better": false
     },
     {
      "label": "Avg margin",
-     "a": 23.5,
-     "b": 22.2,
+     "a": 18.8,
+     "b": 23.6,
      "higher_better": true
     },
     {
@@ -958,7 +980,7 @@
     },
     {
      "label": "Schedule rank in class",
-     "a": 21,
+     "a": 14,
      "b": 1,
      "higher_better": false
     }
