@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T01:25:17",
+ "generated": "2026-12-07T14:08:34",
  "season": 2026,
  "ratings_last_updated": "November 30, 2026 at 02:17 PM",
  "simulations": 20000,
@@ -3754,6 +3754,84 @@
    ],
    "overtime": false,
    "forfeit": false
+  },
+  {
+   "date": "2026-12-04",
+   "teams": [
+    "Lamar",
+    "Centralia"
+   ],
+   "score": [
+    27,
+    16
+   ],
+   "overtime": false,
+   "forfeit": false
+  },
+  {
+   "date": "2026-12-04",
+   "teams": [
+    "Lift for Life Academy Charter",
+    "Kearney"
+   ],
+   "score": [
+    8,
+    11
+   ],
+   "overtime": false,
+   "forfeit": false
+  },
+  {
+   "date": "2026-12-04",
+   "teams": [
+    "Jackson",
+    "Rockhurst"
+   ],
+   "score": [
+    28,
+    21
+   ],
+   "overtime": false,
+   "forfeit": false
+  },
+  {
+   "date": "2026-12-05",
+   "teams": [
+    "Cardinal Ritter",
+    "Helias Catholic"
+   ],
+   "score": [
+    30,
+    6
+   ],
+   "overtime": false,
+   "forfeit": false
+  },
+  {
+   "date": "2026-12-05",
+   "teams": [
+    "St. Pius X (Kansas City)",
+    "St. Pius X (Festus)"
+   ],
+   "score": [
+    49,
+    6
+   ],
+   "overtime": false,
+   "forfeit": false
+  },
+  {
+   "date": "2026-12-05",
+   "teams": [
+    "Thayer",
+    "Salisbury"
+   ],
+   "score": [
+    22,
+    14
+   ],
+   "overtime": false,
+   "forfeit": false
   }
  ],
  "classes": {
@@ -3881,7 +3959,7 @@
       1.0,
       1.0,
       1.0,
-      0.8583
+      1.0
      ],
      "reach_display": [
       ">99%",
@@ -3889,7 +3967,7 @@
       ">99%",
       ">99%",
       ">99%",
-      "86%"
+      ">99%"
      ]
     },
     {
@@ -3919,7 +3997,7 @@
       1.0,
       1.0,
       1.0,
-      0.1417
+      0.0
      ],
      "reach_display": [
       ">99%",
@@ -3927,7 +4005,7 @@
       ">99%",
       ">99%",
       ">99%",
-      "14%"
+      "0%"
      ]
     },
     {
@@ -5704,7 +5782,7 @@
       1.0,
       1.0,
       1.0,
-      0.8864
+      1.0
      ],
      "reach_display": [
       ">99%",
@@ -5712,7 +5790,7 @@
       ">99%",
       ">99%",
       ">99%",
-      "89%"
+      ">99%"
      ]
     },
     {
@@ -5742,7 +5820,7 @@
       1.0,
       1.0,
       1.0,
-      0.1135
+      0.0
      ],
      "reach_display": [
       ">99%",
@@ -5750,7 +5828,7 @@
       ">99%",
       ">99%",
       ">99%",
-      "11%"
+      "0%"
      ]
     },
     {
@@ -8067,7 +8145,7 @@
       1.0,
       1.0,
       1.0,
-      0.9757
+      1.0
      ],
      "reach_display": [
       ">99%",
@@ -8075,7 +8153,7 @@
       ">99%",
       ">99%",
       ">99%",
-      "98%"
+      ">99%"
      ]
     },
     {
@@ -8105,7 +8183,7 @@
       1.0,
       1.0,
       1.0,
-      0.0243
+      0.0
      ],
      "reach_display": [
       ">99%",
@@ -8113,7 +8191,7 @@
       ">99%",
       ">99%",
       ">99%",
-      "2%"
+      "0%"
      ]
     },
     {
@@ -10479,7 +10557,7 @@
       1.0,
       1.0,
       1.0,
-      0.9919
+      1.0
      ],
      "reach_display": [
       ">99%",
@@ -10487,7 +10565,7 @@
       ">99%",
       ">99%",
       ">99%",
-      "99%"
+      ">99%"
      ]
     },
     {
@@ -10517,7 +10595,7 @@
       1.0,
       1.0,
       1.0,
-      0.0081
+      0.0
      ],
      "reach_display": [
       ">99%",
@@ -10525,7 +10603,7 @@
       ">99%",
       ">99%",
       ">99%",
-      "1%"
+      "0%"
      ]
     },
     {
@@ -12865,44 +12943,6 @@
    },
    "teams": [
     {
-     "team": "Helias Catholic",
-     "district": 5,
-     "seed": 1,
-     "bye": true,
-     "record": "9-0",
-     "ovr": 53.65,
-     "off": 23.63,
-     "def": 30.02,
-     "ovr_rank": 14,
-     "class_rank": 1,
-     "slug": "helias-catholic",
-     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/helias-catholic.png",
-     "history": {
-      "final_fours": 12,
-      "last_final_four": 2024,
-      "final_four_drought": 2,
-      "titles": 3,
-      "last_title": 2020,
-      "title_drought": 6
-     },
-     "reach": [
-      1.0,
-      1.0,
-      1.0,
-      1.0,
-      1.0,
-      0.5335
-     ],
-     "reach_display": [
-      ">99%",
-      ">99%",
-      ">99%",
-      ">99%",
-      ">99%",
-      "53%"
-     ]
-    },
-    {
      "team": "Cardinal Ritter",
      "district": 3,
      "seed": 4,
@@ -12929,7 +12969,7 @@
       1.0,
       1.0,
       1.0,
-      0.4664
+      1.0
      ],
      "reach_display": [
       ">99%",
@@ -12937,7 +12977,45 @@
       ">99%",
       ">99%",
       ">99%",
-      "47%"
+      ">99%"
+     ]
+    },
+    {
+     "team": "Helias Catholic",
+     "district": 5,
+     "seed": 1,
+     "bye": true,
+     "record": "9-0",
+     "ovr": 53.65,
+     "off": 23.63,
+     "def": 30.02,
+     "ovr_rank": 14,
+     "class_rank": 1,
+     "slug": "helias-catholic",
+     "logo": "https://raw.githubusercontent.com/AllMOSports/All_MO_Sports-Data/main/logos_main2/helias-catholic.png",
+     "history": {
+      "final_fours": 12,
+      "last_final_four": 2024,
+      "final_four_drought": 2,
+      "titles": 3,
+      "last_title": 2020,
+      "title_drought": 6
+     },
+     "reach": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.0
+     ],
+     "reach_display": [
+      ">99%",
+      ">99%",
+      ">99%",
+      ">99%",
+      ">99%",
+      "0%"
      ]
     },
     {
@@ -15291,7 +15369,7 @@
       1.0,
       1.0,
       1.0,
-      0.5667
+      1.0
      ],
      "reach_display": [
       ">99%",
@@ -15299,7 +15377,7 @@
       ">99%",
       ">99%",
       ">99%",
-      "57%"
+      ">99%"
      ]
     },
     {
@@ -15329,7 +15407,7 @@
       1.0,
       1.0,
       1.0,
-      0.4333
+      0.0
      ],
      "reach_display": [
       ">99%",
@@ -15337,7 +15415,7 @@
       ">99%",
       ">99%",
       ">99%",
-      "43%"
+      "0%"
      ]
     },
     {
