@@ -14227,5 +14227,59 @@
     "score2": 35,
     "forfeit": false,
     "overtime": false
+  },
+  {
+    "date": "2026-12-04",
+    "team1": "Lamar",
+    "score1": 27,
+    "team2": "Centralia",
+    "score2": 16,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-04",
+    "team1": "Lift for Life Academy Charter",
+    "score1": 8,
+    "team2": "Kearney",
+    "score2": 11,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-04",
+    "team1": "Jackson",
+    "score1": 28,
+    "team2": "Rockhurst",
+    "score2": 21,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-05",
+    "team1": "Cardinal Ritter",
+    "score1": 30,
+    "team2": "Helias Catholic",
+    "score2": 6,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-05",
+    "team1": "St. Pius X (Kansas City)",
+    "score1": 49,
+    "team2": "St. Pius X (Festus)",
+    "score2": 6,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-05",
+    "team1": "Thayer",
+    "score1": 22,
+    "team2": "Salisbury",
+    "score2": 14,
+    "forfeit": false,
+    "overtime": false
   }
 ]

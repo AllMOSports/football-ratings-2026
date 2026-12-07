@@ -20040,6 +20040,78 @@
     "overtime": false
   },
   {
+    "date": "2026-12-04",
+    "week": 15,
+    "team1": "Lamar",
+    "team1_classified": true,
+    "score1": 27,
+    "team2": "Centralia",
+    "team2_classified": true,
+    "score2": 16,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-04",
+    "week": 15,
+    "team1": "Lift for Life Academy Charter",
+    "team1_classified": true,
+    "score1": 8,
+    "team2": "Kearney",
+    "team2_classified": true,
+    "score2": 11,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-04",
+    "week": 15,
+    "team1": "Jackson",
+    "team1_classified": true,
+    "score1": 28,
+    "team2": "Rockhurst",
+    "team2_classified": true,
+    "score2": 21,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-05",
+    "week": 15,
+    "team1": "Cardinal Ritter",
+    "team1_classified": true,
+    "score1": 30,
+    "team2": "Helias Catholic",
+    "team2_classified": true,
+    "score2": 6,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-05",
+    "week": 15,
+    "team1": "St. Pius X (Kansas City)",
+    "team1_classified": true,
+    "score1": 49,
+    "team2": "St. Pius X (Festus)",
+    "team2_classified": true,
+    "score2": 6,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-05",
+    "week": 15,
+    "team1": "Thayer",
+    "team1_classified": true,
+    "score1": 22,
+    "team2": "Salisbury",
+    "team2_classified": true,
+    "score2": 14,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
     "date": "2026-11-26",
     "week": 14,
     "team1": "Kirkwood",
