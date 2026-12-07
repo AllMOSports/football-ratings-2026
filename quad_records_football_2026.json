@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "sport": "football",
-  "last_updated": "November 30, 2026 at 08:17 AM",
+  "last_updated": "December 07, 2026 at 08:08 AM",
   "ratings_last_updated": "November 30, 2026 at 02:17 PM",
   "method": "Opponent quads use the 75th/50th/25th percentile OVR rating of the team's own class. Current ratings. Regular season + postseason. Out-of-state opponents and forfeits not counted.",
   "cutoffs": {
@@ -200,11 +200,11 @@
       "district": 1,
       "ovr_rank": 71,
       "ovr_rating": 21.13,
-      "q1": "3-2",
+      "q1": "4-2",
       "q2": "4-0",
       "q3": "1-0",
       "q4": "1-0",
-      "q1_wins": 3,
+      "q1_wins": 4,
       "q1_losses": 2,
       "q2_wins": 4,
       "q2_losses": 0,
@@ -322,6 +322,16 @@
           "quad": "Q1",
           "result": "W",
           "score": "52-26"
+        },
+        {
+          "date": "2026-12-05",
+          "week": 15,
+          "opponent": "Salisbury",
+          "opp_class": 1,
+          "opp_ovr": 4.06,
+          "quad": "Q1",
+          "result": "W",
+          "score": "22-14"
         }
       ]
     },
@@ -331,12 +341,12 @@
       "district": 7,
       "ovr_rank": 123,
       "ovr_rating": 4.06,
-      "q1": "1-0",
+      "q1": "1-1",
       "q2": "2-0",
       "q3": "5-0",
       "q4": "5-0",
       "q1_wins": 1,
-      "q1_losses": 0,
+      "q1_losses": 1,
       "q2_wins": 2,
       "q2_losses": 0,
       "q3_wins": 5,
@@ -473,6 +483,16 @@
           "quad": "Q2",
           "result": "W",
           "score": "42-14"
+        },
+        {
+          "date": "2026-12-05",
+          "week": 15,
+          "opponent": "Thayer",
+          "opp_class": 1,
+          "opp_ovr": 21.13,
+          "quad": "Q1",
+          "result": "L",
+          "score": "14-22"
         }
       ]
     },
@@ -5351,11 +5371,11 @@
       "district": 4,
       "ovr_rank": 19,
       "ovr_rating": 48.49,
-      "q1": "10-0",
+      "q1": "11-0",
       "q2": "2-0",
       "q3": "0-0",
       "q4": "0-0",
-      "q1_wins": 10,
+      "q1_wins": 11,
       "q1_losses": 0,
       "q2_wins": 2,
       "q2_losses": 0,
@@ -5483,6 +5503,16 @@
           "quad": "Q1",
           "result": "W",
           "score": "28-0"
+        },
+        {
+          "date": "2026-12-04",
+          "week": 15,
+          "opponent": "Centralia",
+          "opp_class": 2,
+          "opp_ovr": 29.14,
+          "quad": "Q1",
+          "result": "W",
+          "score": "27-16"
         }
       ]
     },
@@ -5794,12 +5824,12 @@
       "district": 7,
       "ovr_rank": 53,
       "ovr_rating": 29.14,
-      "q1": "5-0",
+      "q1": "5-1",
       "q2": "4-0",
       "q3": "2-0",
       "q4": "2-0",
       "q1_wins": 5,
-      "q1_losses": 0,
+      "q1_losses": 1,
       "q2_wins": 4,
       "q2_losses": 0,
       "q3_wins": 2,
@@ -5936,6 +5966,16 @@
           "quad": "Q1",
           "result": "W",
           "score": "14-7"
+        },
+        {
+          "date": "2026-12-04",
+          "week": 15,
+          "opponent": "Lamar",
+          "opp_class": 2,
+          "opp_ovr": 48.49,
+          "quad": "Q1",
+          "result": "L",
+          "score": "16-27"
         }
       ]
     },
@@ -12085,11 +12125,11 @@
       "district": 8,
       "ovr_rank": 12,
       "ovr_rating": 55.27,
-      "q1": "7-2",
+      "q1": "8-2",
       "q2": "2-0",
       "q3": "0-0",
       "q4": "0-0",
-      "q1_wins": 7,
+      "q1_wins": 8,
       "q1_losses": 2,
       "q2_wins": 2,
       "q2_losses": 0,
@@ -12207,6 +12247,16 @@
           "quad": "Q1",
           "result": "W",
           "score": "20-14"
+        },
+        {
+          "date": "2026-12-05",
+          "week": 15,
+          "opponent": "St. Pius X (Festus)",
+          "opp_class": 3,
+          "opp_ovr": 23.27,
+          "quad": "Q1",
+          "result": "W",
+          "score": "49-6"
         }
       ]
     },
@@ -12760,12 +12810,12 @@
       "district": 2,
       "ovr_rank": 64,
       "ovr_rating": 23.27,
-      "q1": "2-2",
+      "q1": "2-3",
       "q2": "3-0",
       "q3": "2-0",
       "q4": "3-0",
       "q1_wins": 2,
-      "q1_losses": 2,
+      "q1_losses": 3,
       "q2_wins": 3,
       "q2_losses": 0,
       "q3_wins": 2,
@@ -12892,6 +12942,16 @@
           "quad": "Q1",
           "result": "W",
           "score": "62-41"
+        },
+        {
+          "date": "2026-12-05",
+          "week": 15,
+          "opponent": "St. Pius X (Kansas City)",
+          "opp_class": 3,
+          "opp_ovr": 55.27,
+          "quad": "Q1",
+          "result": "L",
+          "score": "6-49"
         }
       ]
     },
@@ -18889,11 +18949,11 @@
       "district": 8,
       "ovr_rank": 1,
       "ovr_rating": 72.22,
-      "q1": "7-0",
+      "q1": "8-0",
       "q2": "3-0",
       "q3": "2-0",
       "q4": "1-0",
-      "q1_wins": 7,
+      "q1_wins": 8,
       "q1_losses": 0,
       "q2_wins": 3,
       "q2_losses": 0,
@@ -19031,6 +19091,16 @@
           "quad": "Q1",
           "result": "W",
           "score": "59-21"
+        },
+        {
+          "date": "2026-12-04",
+          "week": 15,
+          "opponent": "Lift for Life Academy Charter",
+          "opp_class": 4,
+          "opp_ovr": 33.85,
+          "quad": "Q1",
+          "result": "W",
+          "score": "11-8"
         }
       ]
     },
@@ -19171,12 +19241,12 @@
       "district": 3,
       "ovr_rank": 45,
       "ovr_rating": 33.85,
-      "q1": "3-5",
+      "q1": "3-6",
       "q2": "1-0",
       "q3": "1-0",
       "q4": "1-0",
       "q1_wins": 3,
-      "q1_losses": 5,
+      "q1_losses": 6,
       "q2_wins": 1,
       "q2_losses": 0,
       "q3_wins": 1,
@@ -19293,6 +19363,16 @@
           "quad": "Q1",
           "result": "W",
           "score": "20-0"
+        },
+        {
+          "date": "2026-12-04",
+          "week": 15,
+          "opponent": "Kearney",
+          "opp_class": 4,
+          "opp_ovr": 72.22,
+          "quad": "Q1",
+          "result": "L",
+          "score": "8-11"
         }
       ]
     },
@@ -25673,12 +25753,12 @@
       "district": 5,
       "ovr_rank": 14,
       "ovr_rating": 53.65,
-      "q1": "6-0",
+      "q1": "6-1",
       "q2": "5-0",
       "q3": "0-0",
       "q4": "2-0",
       "q1_wins": 6,
-      "q1_losses": 0,
+      "q1_losses": 1,
       "q2_wins": 5,
       "q2_losses": 0,
       "q3_wins": 0,
@@ -25815,6 +25895,16 @@
           "quad": "Q1",
           "result": "W",
           "score": "37-18"
+        },
+        {
+          "date": "2026-12-05",
+          "week": 15,
+          "opponent": "Cardinal Ritter",
+          "opp_class": 5,
+          "opp_ovr": 51.97,
+          "quad": "Q1",
+          "result": "L",
+          "score": "6-30"
         }
       ]
     },
@@ -25824,11 +25914,11 @@
       "district": 3,
       "ovr_rank": 16,
       "ovr_rating": 51.97,
-      "q1": "3-2",
+      "q1": "4-2",
       "q2": "4-0",
       "q3": "0-0",
       "q4": "1-0",
-      "q1_wins": 3,
+      "q1_wins": 4,
       "q1_losses": 2,
       "q2_wins": 4,
       "q2_losses": 0,
@@ -25936,6 +26026,16 @@
           "quad": "Q1",
           "result": "W",
           "score": "62-30"
+        },
+        {
+          "date": "2026-12-05",
+          "week": 15,
+          "opponent": "Helias Catholic",
+          "opp_class": 5,
+          "opp_ovr": 53.65,
+          "quad": "Q1",
+          "result": "W",
+          "score": "30-6"
         }
       ]
     },
@@ -32648,11 +32748,11 @@
       "district": 1,
       "ovr_rank": 3,
       "ovr_rating": 70.34,
-      "q1": "1-0",
+      "q1": "2-0",
       "q2": "4-0",
       "q3": "3-0",
       "q4": "3-0",
-      "q1_wins": 1,
+      "q1_wins": 2,
       "q1_losses": 0,
       "q2_wins": 4,
       "q2_losses": 0,
@@ -32770,6 +32870,16 @@
           "quad": "Q2",
           "result": "W",
           "score": "42-24"
+        },
+        {
+          "date": "2026-12-04",
+          "week": 15,
+          "opponent": "Rockhurst",
+          "opp_class": 6,
+          "opp_ovr": 67.72,
+          "quad": "Q1",
+          "result": "W",
+          "score": "28-21"
         }
       ]
     },
@@ -32779,12 +32889,12 @@
       "district": 7,
       "ovr_rank": 4,
       "ovr_rating": 67.72,
-      "q1": "6-2",
+      "q1": "6-3",
       "q2": "1-0",
       "q3": "0-0",
       "q4": "0-0",
       "q1_wins": 6,
-      "q1_losses": 2,
+      "q1_losses": 3,
       "q2_wins": 1,
       "q2_losses": 0,
       "q3_wins": 0,
@@ -32881,6 +32991,16 @@
           "quad": "Q1",
           "result": "W",
           "score": "35-14"
+        },
+        {
+          "date": "2026-12-04",
+          "week": 15,
+          "opponent": "Jackson",
+          "opp_class": 6,
+          "opp_ovr": 70.34,
+          "quad": "Q1",
+          "result": "L",
+          "score": "21-28"
         }
       ]
     },
